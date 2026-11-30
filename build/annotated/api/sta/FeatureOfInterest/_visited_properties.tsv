@@ -1,9 +1,9 @@
-path	@id
-/@iot.id	@id
-/@iot.selfLink	orel:iana/1.0/self
-/name	http://purl.org/dc/terms/title
-/description	http://purl.org/dc/terms/description
-/encodingType	https://w3c.github.io/dxwg/dcat/mediaType
-/feature	https://purl.org/geojson/vocab#Feature
-/properties	
-/Observations@iot.navigationLink	https://schemas.opengis.org/sta/def/core#Observation
+path	@id	schema
+/@iot.id	@id	/github/workspace/build/annotated/api/sta/FeatureOfInterest/schema.yaml
+/@iot.selfLink	orel:iana/1.0/self	/github/workspace/build/annotated/api/sta/FeatureOfInterest/schema.yaml
+/name	http://purl.org/dc/terms/title	/github/workspace/build/annotated/api/sta/FeatureOfInterest/schema.yaml
+/description	http://purl.org/dc/terms/description	/github/workspace/build/annotated/api/sta/FeatureOfInterest/schema.yaml
+/encodingType	https://w3c.github.io/dxwg/dcat/mediaType	/github/workspace/build/annotated/api/sta/FeatureOfInterest/schema.yaml
+/feature	https://purl.org/geojson/vocab#Feature	/github/workspace/build/annotated/api/sta/FeatureOfInterest/schema.yaml
+/properties		/github/workspace/build/annotated/api/sta/FeatureOfInterest/schema.yaml
+/Observations@iot.navigationLink	https://schemas.opengis.org/sta/def/core#Observation	/github/workspace/build/annotated/api/sta/FeatureOfInterest/schema.yaml

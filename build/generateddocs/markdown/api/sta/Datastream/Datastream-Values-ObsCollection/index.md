@@ -226,6 +226,11 @@ x-jsonld-extra-terms:
     x-jsonld-type: '@id'
 x-jsonld-prefixes:
   sosa: https://www.w3.org/TR/vocab-ssn/#
+x-bblocks-metadata:
+  itemIdentifier: ogc.api.sta.Datastream.Datastream-Values-ObsCollection
+  register: https://ogcincubator.github.io/bblocks-sta/build/register.json
+  version: '0.1'
+  dateOfLastChange: '2025-03-21'
 
 ```
 
@@ -240,6 +245,10 @@ Links to the schema:
 ```jsonld
 {
   "@context": {
+    "Observations@iot.navigationLink": {
+      "@id": "sosa:hasMember",
+      "@type": "@id"
+    },
     "@iot.count": "sosa:collectionCount",
     "@iot.id": "@id",
     "@iot.selfLink": "orel:iana/1.0/self",
@@ -251,10 +260,6 @@ Links to the schema:
     "Datastream@iot.navigationLink": "sosa:isMemberOf",
     "FeatureOfInterest@iot.navigationLink": "sosa:hasFeatureOfInterest",
     "value": "@graph",
-    "Observations@iot.navigationLink": {
-      "@id": "sosa:hasMember",
-      "@type": "@id"
-    },
     "sosa": "https://www.w3.org/TR/vocab-ssn/#",
     "orel": "http://www.opengis.net/def/rel/",
     "sta": "https://schemas.opengis.org/sta/def/core#",

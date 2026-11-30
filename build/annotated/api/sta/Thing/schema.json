@@ -58,5 +58,11 @@
     "sta": "https://schemas.opengis.org/sta/def/core#",
     "sosa": "https://www.w3.org/TR/vocab-ssn/#",
     "rel": "http://www.iana.org/assignments/relation/"
+  },
+  "x-bblocks-metadata": {
+    "itemIdentifier": "ogc.api.sta.Thing",
+    "register": "https://ogcincubator.github.io/bblocks-sta/build/register.json",
+    "version": "0.1",
+    "dateOfLastChange": "2025-03-21"
   }
 }

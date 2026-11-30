@@ -77,5 +77,11 @@
     "skos": "http://www.w3.org/2004/02/skos/core#",
     "iana": "https://www.iana.org/assignments/media-types/",
     "rel": "http://www.iana.org/assignments/relation/"
+  },
+  "x-bblocks-metadata": {
+    "itemIdentifier": "ogc.api.sta.FeatureOfInterest",
+    "register": "https://ogcincubator.github.io/bblocks-sta/build/register.json",
+    "version": "0.1",
+    "dateOfLastChange": "2025-03-21"
   }
 }

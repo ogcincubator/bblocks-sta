@@ -125,6 +125,11 @@ x-jsonld-prefixes:
   sta: https://schemas.opengis.org/sta/def/core#
   sosa: https://www.w3.org/TR/vocab-ssn/#
   rel: http://www.iana.org/assignments/relation/
+x-bblocks-metadata:
+  itemIdentifier: ogc.api.sta.Thing
+  register: https://ogcincubator.github.io/bblocks-sta/build/register.json
+  version: '0.1'
+  dateOfLastChange: '2025-03-21'
 
 ```
 
@@ -139,11 +144,11 @@ Links to the schema:
 ```jsonld
 {
   "@context": {
-    "@iot.id": "@id",
-    "@iot.selfLink": "orel:iana/1.0/self",
     "Locations@iot.navigationLink": "sta:Locations",
     "Datastreams@iot.navigationLink": "sta:Datastreams",
     "HistoricalLocations@iot.navigationLink": "sta:HistoricalLocations",
+    "@iot.id": "@id",
+    "@iot.selfLink": "orel:iana/1.0/self",
     "orel": "http://www.opengis.net/def/rel/",
     "sta": "https://schemas.opengis.org/sta/def/core#",
     "sosa": "https://www.w3.org/TR/vocab-ssn/#",

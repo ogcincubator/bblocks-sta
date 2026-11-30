@@ -48,5 +48,11 @@
     "dct": "http://purl.org/dc/terms/",
     "sta": "https://schemas.opengis.org/sta/def/core#",
     "rel": "http://www.iana.org/assignments/relation/"
+  },
+  "x-bblocks-metadata": {
+    "itemIdentifier": "ogc.api.sta.Datastream",
+    "register": "https://ogcincubator.github.io/bblocks-sta/build/register.json",
+    "version": "0.1",
+    "dateOfLastChange": "2025-03-21"
   }
 }

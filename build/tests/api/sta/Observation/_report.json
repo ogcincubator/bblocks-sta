@@ -2,7 +2,7 @@
   "title": "Validation report for ogc.api.sta.Observation - STA Observation",
   "bblockName": "STA Observation",
   "bblockId": "ogc.api.sta.Observation",
-  "generated": "2025-03-21T17:06:14.638983+00:00",
+  "generated": "2026-11-30T12:03:13.551115+00:00",
   "result": true,
   "items": [
     {
@@ -16,6 +16,7 @@
         "language": "application/json"
       },
       "result": true,
+      "hasWarnings": false,
       "sections": [
         {
           "name": "FILES",
@@ -23,7 +24,7 @@
           "entries": [
             {
               "isError": false,
-              "message": "Using example_1_1.json from examples"
+              "message": "Using examples/Observation.json from examples"
             },
             {
               "op": "jsonld-uplift",
@@ -62,6 +63,7 @@
     }
   ],
   "globalErrors": {},
+  "hasWarnings": false,
   "counts": {
     "total": 1,
     "passed": 1,

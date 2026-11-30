@@ -116,6 +116,11 @@ x-jsonld-prefixes:
   iana: https://www.iana.org/assignments/media-types/
   rel: http://www.iana.org/assignments/relation/
   geojson: https://purl.org/geojson/vocab#
+x-bblocks-metadata:
+  itemIdentifier: ogc.api.sta.Sensor
+  register: https://ogcincubator.github.io/bblocks-sta/build/register.json
+  version: '0.1'
+  dateOfLastChange: '2025-03-21'
 
 ```
 
@@ -130,12 +135,12 @@ Links to the schema:
 ```jsonld
 {
   "@context": {
+    "Observations@iot.navigationLink": "sosa:madeObservation",
     "@iot.id": "@id",
     "@iot.selfLink": "orel:iana/1.0/self",
     "name": "dct:title",
     "description": "dct:description",
     "encodingType": "dcat:mediaType",
-    "Observations@iot.navigationLink": "sosa:madeObservation",
     "orel": "http://www.opengis.net/def/rel/",
     "dct": "http://purl.org/dc/terms/",
     "dcat": "https://w3c.github.io/dxwg/dcat/",

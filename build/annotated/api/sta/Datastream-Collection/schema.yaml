@@ -7,3 +7,8 @@ x-jsonld-extra-terms:
     x-jsonld-type: '@id'
 x-jsonld-prefixes:
   sosa: http://www.w3.org/ns/sosa/
+x-bblocks-metadata:
+  itemIdentifier: ogc.api.sta.Datastream-Collection
+  register: https://ogcincubator.github.io/bblocks-sta/build/register.json
+  version: '0.1'
+  dateOfLastChange: '2025-03-21'

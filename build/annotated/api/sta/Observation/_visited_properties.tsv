@@ -1,11 +1,11 @@
-path	@id
-/@iot.id	@id
-/@iot.selfLink	http://www.opengis.net/def/rel/iana/1.0/self
-/parameters	
-/phenomenonTime	https://www.w3.org/TR/vocab-ssn/#phenomenonTime
-/result	https://www.w3.org/TR/vocab-ssn/#hasSimpleResult
-/resultQuality	https://www.w3.org/TR/vocab-ssn/#resultQuality
-/resultTime	https://www.w3.org/TR/vocab-ssn/#resultTime
-/validTime	https://schemas.opengis.org/sta/def/core#validTime
-/Datastream@iot.navigationLink	https://www.w3.org/TR/vocab-ssn/#isMemberOf
-/FeatureOfInterest@iot.navigationLink	https://www.w3.org/TR/vocab-ssn/#hasFeatureOfInterest
+path	@id	schema
+/@iot.id	@id	/github/workspace/build/annotated/api/sta/Observation/schema.yaml
+/@iot.selfLink	http://www.opengis.net/def/rel/iana/1.0/self	/github/workspace/build/annotated/api/sta/Observation/schema.yaml
+/parameters		/github/workspace/build/annotated/api/sta/Observation/schema.yaml
+/phenomenonTime	https://www.w3.org/TR/vocab-ssn/#phenomenonTime	/github/workspace/build/annotated/api/sta/Observation/schema.yaml
+/result	https://www.w3.org/TR/vocab-ssn/#hasSimpleResult	/github/workspace/build/annotated/api/sta/Observation/schema.yaml
+/resultQuality	https://www.w3.org/TR/vocab-ssn/#resultQuality	/github/workspace/build/annotated/api/sta/Observation/schema.yaml
+/resultTime	https://www.w3.org/TR/vocab-ssn/#resultTime	/github/workspace/build/annotated/api/sta/Observation/schema.yaml
+/validTime	https://schemas.opengis.org/sta/def/core#validTime	/github/workspace/build/annotated/api/sta/Observation/schema.yaml
+/Datastream@iot.navigationLink	https://www.w3.org/TR/vocab-ssn/#isMemberOf	/github/workspace/build/annotated/api/sta/Observation/schema.yaml
+/FeatureOfInterest@iot.navigationLink	https://www.w3.org/TR/vocab-ssn/#hasFeatureOfInterest	/github/workspace/build/annotated/api/sta/Observation/schema.yaml

@@ -123,6 +123,11 @@ x-jsonld-prefixes:
   dct: http://purl.org/dc/terms/
   sta: https://schemas.opengis.org/sta/def/core#
   rel: http://www.iana.org/assignments/relation/
+x-bblocks-metadata:
+  itemIdentifier: ogc.api.sta.Datastream
+  register: https://ogcincubator.github.io/bblocks-sta/build/register.json
+  version: '0.1'
+  dateOfLastChange: '2025-03-21'
 
 ```
 
@@ -137,8 +142,6 @@ Links to the schema:
 ```jsonld
 {
   "@context": {
-    "@iot.id": "@id",
-    "@iot.selfLink": "orel:iana/1.0/self",
     "phenomenonTime": "sosa:phenomenonTime",
     "name": "dct:title",
     "description": "dct:description",
@@ -157,6 +160,8 @@ Links to the schema:
       "@id": "sosa:featureOfInterest",
       "@type": "@id"
     },
+    "@iot.id": "@id",
+    "@iot.selfLink": "orel:iana/1.0/self",
     "orel": "http://www.opengis.net/def/rel/",
     "sosa": "http://www.w3.org/ns/sosa/",
     "dct": "http://purl.org/dc/terms/",

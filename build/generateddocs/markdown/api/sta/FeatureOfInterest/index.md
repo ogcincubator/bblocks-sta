@@ -161,6 +161,11 @@ x-jsonld-prefixes:
   skos: http://www.w3.org/2004/02/skos/core#
   iana: https://www.iana.org/assignments/media-types/
   rel: http://www.iana.org/assignments/relation/
+x-bblocks-metadata:
+  itemIdentifier: ogc.api.sta.FeatureOfInterest
+  register: https://ogcincubator.github.io/bblocks-sta/build/register.json
+  version: '0.1'
+  dateOfLastChange: '2025-03-21'
 
 ```
 
@@ -175,6 +180,13 @@ Links to the schema:
 ```jsonld
 {
   "@context": {
+    "LineString": "geojson:LineString",
+    "MultiLineString": "geojson:MultiLineString",
+    "MultiPoint": "geojson:MultiPoint",
+    "MultiPolygon": "geojson:MultiPolygon",
+    "Point": "geojson:Point",
+    "Polygon": "geojson:Polygon",
+    "geometry": "geojson:geometry",
     "@iot.id": "@id",
     "@iot.selfLink": "orel:iana/1.0/self",
     "name": "dct:title",
@@ -191,13 +203,6 @@ Links to the schema:
       "@id": "geojson:Feature"
     },
     "Observations@iot.navigationLink": "sta:Observation",
-    "LineString": "geojson:LineString",
-    "MultiLineString": "geojson:MultiLineString",
-    "MultiPoint": "geojson:MultiPoint",
-    "MultiPolygon": "geojson:MultiPolygon",
-    "Point": "geojson:Point",
-    "Polygon": "geojson:Polygon",
-    "geometry": "geojson:geometry",
     "dct": "http://purl.org/dc/terms/",
     "dcat": "https://w3c.github.io/dxwg/dcat/",
     "geojson": "https://purl.org/geojson/vocab#",

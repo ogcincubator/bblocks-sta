@@ -1,9 +1,9 @@
-path	@id
-/@iot.id	@id
-/@iot.selfLink	http://www.opengis.net/def/rel/iana/1.0/self
-/properties	
-/name	http://purl.org/dc/terms/title
-/description	http://purl.org/dc/terms/description
-/encodingType	https://w3c.github.io/dxwg/dcat/mediaType
-/metadata	
-/Datastream@iot.navigationLink	
+path	@id	schema
+/@iot.id	@id	/github/workspace/build/annotated/api/sta/Sensor/schema.yaml
+/@iot.selfLink	http://www.opengis.net/def/rel/iana/1.0/self	/github/workspace/build/annotated/api/sta/Sensor/schema.yaml
+/properties		/github/workspace/build/annotated/api/sta/Sensor/schema.yaml
+/name	http://purl.org/dc/terms/title	/github/workspace/build/annotated/api/sta/Sensor/schema.yaml
+/description	http://purl.org/dc/terms/description	/github/workspace/build/annotated/api/sta/Sensor/schema.yaml
+/encodingType	https://w3c.github.io/dxwg/dcat/mediaType	/github/workspace/build/annotated/api/sta/Sensor/schema.yaml
+/metadata		/github/workspace/build/annotated/api/sta/Sensor/schema.yaml
+/Datastream@iot.navigationLink		/github/workspace/build/annotated/api/sta/Sensor/schema.yaml

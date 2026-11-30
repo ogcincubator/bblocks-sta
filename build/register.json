@@ -1,13 +1,14 @@
 {
+  "metaRegistry": "https://w3id.org/ogc/bblocks/meta-register.json",
   "name": "Sensor Things API Building Blocks",
   "abstract": "This is set of data [building blocks](https://ogcincubator.github.io/bblocks-docs/) describing reusable components of the Sensor Things API 1.1.  Building blocks provide elements that may be reused, and mappings to the underlying OMS model via the SOSA ontology. \n",
   "description": "Initial work on the bblocks extraction was done for the particular cases of the Iliad project.\nThis initial draft can be missing some elements of the STA and relax on some formal constraints for the better support of the JSON Schema, OpenAPI 3.0.1 and JSON-LD specifications.\nThe mapping of schema elements to formal definitions (JSON-LD context files) shall be treated as draft proposition.\n",
-  "modified": "2025-03-21T17:06:12.606671",
+  "modified": "2026-11-30T12:03:12.333891",
   "tooling": {
     "bblocks-postprocess": {
-      "commitId": "\"e8df6b22cb38da4f600f3a0292c58fdef7734f97",
-      "shortCommitId": "\"e8df6b",
-      "date": "2025-03-17T08:34:25+00:00\""
+      "commitId": "93d81e4c6ce1e9d6f3e8f2d6280ccfef2b790574",
+      "shortCommitId": "93d81e4",
+      "date": "2026-11-30T11:51:49+00:00"
     }
   },
   "gitRepository": "https://github.com/ogcincubator/bblocks-sta",
@@ -15,6 +16,7 @@
   "baseURL": "https://ogcincubator.github.io/bblocks-sta/",
   "viewerURL": "https://ogcincubator.github.io/bblocks-sta/",
   "validationReport": "https://ogcincubator.github.io/bblocks-sta/build/tests/report.html",
+  "validationReportJson": "https://ogcincubator.github.io/bblocks-sta/build/tests/report.json",
   "imports": [
     "https://opengeospatial.github.io/bblocks/register.json"
   ],
@@ -45,7 +47,7 @@
         "OMS",
         "SOSA"
       ],
-      "shaclRules": {},
+      "shaclShapes": {},
       "ldContext": "https://ogcincubator.github.io/bblocks-sta/build/annotated/api/sta/Observation/context.jsonld",
       "schema": {
         "application/yaml": "https://ogcincubator.github.io/bblocks-sta/build/annotated/api/sta/Observation/schema.yaml",
@@ -53,8 +55,8 @@
       },
       "sourceSchema": "https://ogcincubator.github.io/bblocks-sta/_sources/Observation/schema.yaml",
       "sourceLdContext": "https://ogcincubator.github.io/bblocks-sta/_sources/Observation/context.jsonld",
+      "resolvedSchemaProperties": "https://ogcincubator.github.io/bblocks-sta/build/annotated/api/sta/Observation/resolvedProperties.json",
       "sourceFiles": "https://ogcincubator.github.io/bblocks-sta/_sources/Observation/",
-      "rdfData": [],
       "validationPassed": true,
       "testOutputs": "https://github.com/ogcincubator/bblocks-sta/blob/master/build/tests/api/sta/Observation/",
       "documentation": {
@@ -98,7 +100,7 @@
         "OMS",
         "SOSA"
       ],
-      "shaclRules": {},
+      "shaclShapes": {},
       "ldContext": "https://ogcincubator.github.io/bblocks-sta/build/annotated/api/sta/Datastream/context.jsonld",
       "schema": {
         "application/yaml": "https://ogcincubator.github.io/bblocks-sta/build/annotated/api/sta/Datastream/schema.yaml",
@@ -106,8 +108,8 @@
       },
       "sourceSchema": "https://ogcincubator.github.io/bblocks-sta/_sources/Datastream/schema.yaml",
       "sourceLdContext": "https://ogcincubator.github.io/bblocks-sta/_sources/Datastream/context.jsonld",
+      "resolvedSchemaProperties": "https://ogcincubator.github.io/bblocks-sta/build/annotated/api/sta/Datastream/resolvedProperties.json",
       "sourceFiles": "https://ogcincubator.github.io/bblocks-sta/_sources/Datastream/",
-      "rdfData": [],
       "validationPassed": true,
       "testOutputs": "https://github.com/ogcincubator/bblocks-sta/blob/master/build/tests/api/sta/Datastream/",
       "documentation": {
@@ -148,7 +150,7 @@
       "tags": [
         "templates"
       ],
-      "shaclRules": {},
+      "shaclShapes": {},
       "ldContext": "https://ogcincubator.github.io/bblocks-sta/build/annotated/api/sta/FeatureOfInterest/context.jsonld",
       "schema": {
         "application/yaml": "https://ogcincubator.github.io/bblocks-sta/build/annotated/api/sta/FeatureOfInterest/schema.yaml",
@@ -156,8 +158,8 @@
       },
       "sourceSchema": "https://ogcincubator.github.io/bblocks-sta/_sources/FeatureOfInterest/schema.yaml",
       "sourceLdContext": "https://ogcincubator.github.io/bblocks-sta/_sources/FeatureOfInterest/context.jsonld",
+      "resolvedSchemaProperties": "https://ogcincubator.github.io/bblocks-sta/build/annotated/api/sta/FeatureOfInterest/resolvedProperties.json",
       "sourceFiles": "https://ogcincubator.github.io/bblocks-sta/_sources/FeatureOfInterest/",
-      "rdfData": [],
       "validationPassed": true,
       "testOutputs": "https://github.com/ogcincubator/bblocks-sta/blob/master/build/tests/api/sta/FeatureOfInterest/",
       "documentation": {
@@ -201,7 +203,7 @@
         "OMS",
         "SOSA"
       ],
-      "shaclRules": {},
+      "shaclShapes": {},
       "ldContext": "https://ogcincubator.github.io/bblocks-sta/build/annotated/api/sta/Sensor/context.jsonld",
       "schema": {
         "application/yaml": "https://ogcincubator.github.io/bblocks-sta/build/annotated/api/sta/Sensor/schema.yaml",
@@ -209,8 +211,8 @@
       },
       "sourceSchema": "https://ogcincubator.github.io/bblocks-sta/_sources/Sensor/schema.yaml",
       "sourceLdContext": "https://ogcincubator.github.io/bblocks-sta/_sources/Sensor/context.jsonld",
+      "resolvedSchemaProperties": "https://ogcincubator.github.io/bblocks-sta/build/annotated/api/sta/Sensor/resolvedProperties.json",
       "sourceFiles": "https://ogcincubator.github.io/bblocks-sta/_sources/Sensor/",
-      "rdfData": [],
       "validationPassed": true,
       "testOutputs": "https://github.com/ogcincubator/bblocks-sta/blob/master/build/tests/api/sta/Sensor/",
       "documentation": {
@@ -254,7 +256,7 @@
         "OMS",
         "SOSA"
       ],
-      "shaclRules": {},
+      "shaclShapes": {},
       "ldContext": "https://ogcincubator.github.io/bblocks-sta/build/annotated/api/sta/Thing/context.jsonld",
       "schema": {
         "application/yaml": "https://ogcincubator.github.io/bblocks-sta/build/annotated/api/sta/Thing/schema.yaml",
@@ -262,8 +264,8 @@
       },
       "sourceSchema": "https://ogcincubator.github.io/bblocks-sta/_sources/Thing/schema.yaml",
       "sourceLdContext": "https://ogcincubator.github.io/bblocks-sta/_sources/Thing/context.jsonld",
+      "resolvedSchemaProperties": "https://ogcincubator.github.io/bblocks-sta/build/annotated/api/sta/Thing/resolvedProperties.json",
       "sourceFiles": "https://ogcincubator.github.io/bblocks-sta/_sources/Thing/",
-      "rdfData": [],
       "validationPassed": true,
       "testOutputs": "https://github.com/ogcincubator/bblocks-sta/blob/master/build/tests/api/sta/Thing/",
       "documentation": {
@@ -307,9 +309,9 @@
         "OMS",
         "SOSA"
       ],
-      "shaclRules": {},
+      "shaclShapes": {},
       "dependsOn": [
-        "ogc.api.sta.Observation"
+        "bblocks://ogc.api.sta.Observation"
       ],
       "ldContext": "https://ogcincubator.github.io/bblocks-sta/build/annotated/api/sta/Datastream/Datastream-Values-ObsCollection/context.jsonld",
       "schema": {
@@ -318,8 +320,8 @@
       },
       "sourceSchema": "https://ogcincubator.github.io/bblocks-sta/_sources/Datastream/Datastream-Values-ObsCollection/schema.yaml",
       "sourceLdContext": "https://ogcincubator.github.io/bblocks-sta/_sources/Datastream/Datastream-Values-ObsCollection/context.jsonld",
+      "resolvedSchemaProperties": "https://ogcincubator.github.io/bblocks-sta/build/annotated/api/sta/Datastream/Datastream-Values-ObsCollection/resolvedProperties.json",
       "sourceFiles": "https://ogcincubator.github.io/bblocks-sta/_sources/Datastream/Datastream-Values-ObsCollection/",
-      "rdfData": [],
       "validationPassed": true,
       "testOutputs": "https://github.com/ogcincubator/bblocks-sta/blob/master/build/tests/api/sta/Datastream/Datastream-Values-ObsCollection/",
       "documentation": {
@@ -363,9 +365,9 @@
         "OMS",
         "SOSA"
       ],
-      "shaclRules": {},
+      "shaclShapes": {},
       "dependsOn": [
-        "ogc.api.sta.Datastream"
+        "bblocks://ogc.api.sta.Datastream"
       ],
       "ldContext": "https://ogcincubator.github.io/bblocks-sta/build/annotated/api/sta/Datastream-Collection/context.jsonld",
       "schema": {
@@ -374,8 +376,8 @@
       },
       "sourceSchema": "https://ogcincubator.github.io/bblocks-sta/_sources/Datastream-Collection/schema.yaml",
       "sourceLdContext": "https://ogcincubator.github.io/bblocks-sta/_sources/Datastream-Collection/context.jsonld",
+      "resolvedSchemaProperties": "https://ogcincubator.github.io/bblocks-sta/build/annotated/api/sta/Datastream-Collection/resolvedProperties.json",
       "sourceFiles": "https://ogcincubator.github.io/bblocks-sta/_sources/Datastream-Collection/",
-      "rdfData": [],
       "validationPassed": true,
       "testOutputs": "https://github.com/ogcincubator/bblocks-sta/blob/master/build/tests/api/sta/Datastream-Collection/",
       "documentation": {
@@ -392,6 +394,27 @@
           "url": "https://ogcincubator.github.io/bblocks-sta/bblock/ogc.api.sta.Datastream-Collection"
         }
       }
+    }
+  ],
+  "remoteCacheDir": "https://ogcincubator.github.io/bblocks-sta/build/annotated/_cache",
+  "links": [
+    {
+      "rel": "self",
+      "href": "https://ogcincubator.github.io/bblocks-sta/build/register.json",
+      "type": "application/json",
+      "title": "This Building Blocks Register in JSON format"
+    },
+    {
+      "rel": "self",
+      "href": "https://ogcincubator.github.io/bblocks-sta/build/bblocks.ttl",
+      "type": "text/turtle",
+      "title": "This Building Blocks Register in RDF Turtle format"
+    },
+    {
+      "rel": "self",
+      "href": "https://ogcincubator.github.io/bblocks-sta/build/bblocks.jsonld",
+      "type": "application/ld+json",
+      "title": "This Building Blocks Register in JSON-LD format"
     }
   ]
 }

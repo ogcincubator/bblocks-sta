@@ -25,5 +25,11 @@
   },
   "x-jsonld-prefixes": {
     "sosa": "https://www.w3.org/TR/vocab-ssn/#"
+  },
+  "x-bblocks-metadata": {
+    "itemIdentifier": "ogc.api.sta.Datastream.Datastream-Values-ObsCollection",
+    "register": "https://ogcincubator.github.io/bblocks-sta/build/register.json",
+    "version": "0.1",
+    "dateOfLastChange": "2025-03-21"
   }
 }
